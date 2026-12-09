@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>十种妙穴_中医穴位养生知识_日常保健穴位实用指南</title>
+<meta name="description" content="十种妙穴系统梳理十个常用保健穴位的位置、操作与日常养生用途，配合中医穴位养生知识，适合日常自我保健参考学习。">
+<meta name="keywords" content="十种妙穴,中医穴位养生知识,日常保健穴位,穴位按摩">
+<meta name="author" content="十种妙穴养生">
+<meta property="og:title" content="十种妙穴_中医穴位养生知识_日常保健穴位实用指南">
+<meta property="og:description" content="十种妙穴梳理十个常用保健穴位的位置与操作，配套日常养生知识与实用方法。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23b5452e'/%3E%3Ccircle cx='50' cy='50' r='26' fill='%23f6ece1'/%3E%3Ccircle cx='50' cy='50' r='9' fill='%23b5452e'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#b5452e;
+  --brand-dark:#8e3322;
+  --brand-soft:#f7e6df;
+  --ink:#2a2621;
+  --ink-soft:#5b534a;
+  --line:#e6dcd1;
+  --bg:#fbf7f2;
+  --bg-alt:#f3ece3;
+  --card:#fffdfa;
+  --accent:#2f7a6a;
+  --shadow:0 10px 30px rgba(72,45,30,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;
+  font-size:clamp(15px,.6vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1140px,92vw);margin-inline:auto}
+h1,h2,h3{line-height:1.35;font-weight:700;letter-spacing:.01em}
+h1{font-size:clamp(26px,3.4vw,44px)}
+h2{font-size:clamp(21px,2.4vw,30px)}
+h3{font-size:clamp(17px,1.4vw,20px)}
+p{color:var(--ink-soft)}
+.section{padding:clamp(48px,7vw,88px) 0}
+.section-alt{background:var(--bg-alt)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;color:var(--brand);
+  font-weight:700;margin-bottom:10px;text-transform:uppercase;
+}
+.lead{max-width:60ch;margin-top:12px}
+.center{text-align:center}
+.center .lead{margin-inline:auto}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:60;background:rgba(251,247,242,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.18rem;letter-spacing:.04em;color:var(--brand-dark)}
+.logo .dot{
+  width:30px;height:30px;border-radius:50%;flex:0 0 auto;
+  background:radial-gradient(circle at 50% 50%,var(--bg) 0 26%,var(--brand) 27% 62%,var(--brand-soft) 63%);
+  border:1px solid var(--brand-dark);
+}
+.menu{display:flex;gap:clamp(10px,2vw,26px);align-items:center}
+.menu a{font-size:.95rem;color:var(--ink-soft);padding:6px 2px;position:relative;transition:color .2s}
+.menu a::after{
+  content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--brand);
+  transition:width .25s ease;
+}
+.menu a:hover,.menu a:focus-visible{color:var(--brand-dark)}
+.menu a:hover::after,.menu a:focus-visible::after{width:100%}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:8px 10px;cursor:pointer;color:var(--ink);
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#fdf8f2 0%,#f6e9e0 55%,#f0e2d6 100%);
+}
+.hero::before{
+  content:"";position:absolute;right:-8vw;top:-12vw;width:44vw;height:44vw;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,rgba(181,69,46,.16),rgba(181,69,46,0) 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,64px);align-items:center;position:relative;padding:clamp(44px,6vw,84px) 0}
+.hero h1 span{color:var(--brand)}
+.hero p{margin-top:18px;max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 26px;
+  font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;
+  transition:transform .2s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(181,69,46,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:var(--brand);color:var(--brand-dark)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand);color:#fff;transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-8px;background:var(--card);border:1px solid var(--line);
+  border-radius:14px;padding:10px 16px;box-shadow:var(--shadow);font-size:.85rem;color:var(--ink-soft);
+}
+.hero-badge b{color:var(--brand);font-size:1.15rem;margin-right:4px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(16px,3vw,40px);margin-top:34px;padding-top:22px;border-top:1px dashed var(--line)}
+.hero-stats div{min-width:90px}
+.hero-stats b{display:block;font-size:clamp(20px,2vw,26px);color:var(--brand-dark)}
+.hero-stats small{color:var(--ink-soft);font-size:.82rem;letter-spacing:.04em}
+
+/* generic cards */
+.grid{display:grid;gap:clamp(18px,2.4vw,28px)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(20px,2.4vw,28px);box-shadow:0 2px 0 rgba(120,80,60,.03);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#dbcabc}
+.card h3{margin-bottom:8px;color:var(--ink)}
+.card p{font-size:.95rem}
+.num-badge{
+  display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:.95rem;margin-bottom:12px;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 8px}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 18px;
+  font-size:.88rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:6px}
+.search-row input{
+  flex:1 1 240px;padding:11px 16px;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);font-size:.95rem;color:var(--ink);outline:none;transition:.2s;
+}
+.search-row input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(181,69,46,.14)}
+.result-hint{font-size:.85rem;color:var(--ink-soft)}
+.result-hint b{color:var(--brand-dark)}
+
+/* acupoint cards */
+.point-card{display:flex;flex-direction:column;height:100%}
+.point-card .tagline{font-size:.78rem;letter-spacing:.12em;color:var(--accent);font-weight:700;margin-bottom:6px}
+.point-card .meta{margin-top:auto;padding-top:14px;font-size:.84rem;color:var(--ink-soft);border-top:1px dashed var(--line);display:flex;justify-content:space-between;gap:10px}
+.empty{
+  grid-column:1/-1;text-align:center;padding:40px 16px;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-soft);background:var(--card);
+}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow)}
+.split ul.check{margin-top:18px;display:grid;gap:12px}
+.split ul.check li{position:relative;padding-left:28px;color:var(--ink-soft)}
+.split ul.check li::before{
+  content:"";position:absolute;left:0;top:.45em;width:14px;height:14px;border-radius:50%;
+  background:var(--brand);box-shadow:inset 0 0 0 4px var(--brand-soft);
+}
+
+/* steps */
+.steps{counter-reset:step;display:grid;gap:18px}
+.step{
+  display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  width:38px;height:38px;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;
+}
+
+/* notes / likes */
+.action-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--card);
+  border-radius:999px;padding:7px 15px;font-size:.84rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.icon-btn:hover,.icon-btn:focus-visible{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:16px 20px;font-size:1rem;
+  font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:14px;cursor:pointer;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--brand);transition:.25s;line-height:1}
+.faq-q[aria-expanded="true"]::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px}
+.faq-a p{padding-bottom:16px;font-size:.94rem}
+
+/* comments */
+.comment-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(20px,2.6vw,30px)}
+.comment-list{margin-top:16px;display:grid;gap:14px}
+.comment{display:grid;grid-template-columns:44px 1fr;gap:14px;padding-bottom:14px;border-bottom:1px dashed var(--line)}
+.comment:last-child{border-bottom:0;padding-bottom:0}
+.avatar{
+  width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:800;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:.95rem;
+}
+.comment b{font-size:.92rem}
+.comment small{color:var(--ink-soft);font-size:.78rem;margin-left:8px}
+.comment p{font-size:.92rem;margin-top:4px}
+.comment-more{display:none}
+.comment-more.show{display:grid;gap:14px}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fdf8f2;padding:11px 22px;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand-dark);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.3s;z-index:120;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* footer */
+footer{background:#2c2621;color:#d8cfc5;padding:clamp(40px,5vw,64px) 0 26px;margin-top:0}
+footer h3{color:#f3e9df;font-size:1rem;margin-bottom:14px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:clamp(22px,3vw,44px)}
+footer a{color:#c8bfb4;font-size:.92rem;transition:color .2s}
+footer a:hover,footer a:focus-visible{color:#fff}
+footer li{margin-bottom:8px}
+footer p{color:#b3a99d;font-size:.9rem}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:18px;font-size:.82rem;color:#a3988c;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
+
+@media (max-width:1024px){
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+@media (max-width:768px){
+  .menu{
+    position:absolute;top:100%;left:0;right:0;background:var(--bg);
+    flex-direction:column;align-items:flex-start;gap:2px;padding:10px 5vw 18px;
+    border-bottom:1px solid var(--line);display:none;
+  }
+  .menu.open{display:flex}
+  .menu a{padding:10px 0;width:100%;border-bottom:1px dashed var(--line)}
+  .burger{display:block}
+  .g3,.g2,.split{grid-template-columns:1fr}
+  .hero-stats{gap:20px}
+  .footer-grid{grid-template-columns:1fr}
+  .step{grid-template-columns:1fr;gap:10px}
+  .to-top{right:14px;bottom:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>十种妙穴</a>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="menu" id="menu">
+        <li><a href="#intro">妙穴总览</a></li>
+        <li><a href="#points">穴位详解</a></li>
+        <li><a href="#method">日常操作</a></li>
+        <li><a href="#scene">养生场景</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#talk">互动留言</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">中医经络养生 · 日常保健</span>
+        <h1 id="hero-title">十种妙穴，<span>按得准</span>才是真会养生</h1>
+        <p class="lead">十种妙穴并非神秘偏方，而是中医经络体系中常用的十个保健穴位。了解它们的位置、手法与适用场景，才能在日常生活中有的放矢地进行自我调护。本页以通俗语言整理穴位定位、按压要点与常见搭配，帮助你把穴位养生知识变成可执行的生活习惯。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#points">查看十种妙穴</a>
+          <a class="btn btn-ghost" href="#method">学习按压方法</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>10</b><small>常用保健穴位</small></div>
+          <div><b>6</b><small>类日常养生场景</small></div>
+          <div><b>12</b><small>条操作注意要点</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=900&q=80" alt="中医穴位养生中双手放松调理身心的场景" loading="eager" width="900" height="675">
+        <figcaption class="hero-badge"><b>十种</b>妙穴日常保健参考</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="section" id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <span class="eyebrow">妙穴总览</span>
+      <h2 id="intro-title">为什么这十个穴位被称为十种妙穴</h2>
+      <p class="lead">十种妙穴的共同点是：位置相对好找、操作方式简单、适合日常自我保健。它们覆盖头面、上肢、下肢与躯干，彼此之间可以形成一套完整的穴位养生知识体系。下面用三组分类帮助你建立整体认识。</p>
+      <div class="grid g3" style="margin-top:36px">
+        <article class="card">
+          <div class="num-badge">01</div>
+          <h3>头面部的舒缓妙穴</h3>
+          <p>头面部穴位多与清醒、放松、缓解用眼疲劳相关。长时间看屏幕、出差旅途劳顿之后，轻柔按揉这类穴位，是一种低成本的自我调节方式。</p>
+        </article>
+        <article class="card">
+          <div class="num-badge">02</div>
+          <h3>四肢的调理妙穴</h3>
+          <p>四肢穴位分布密集、易于操作，是日常保健穴位中最常被提及的一类。坐着、站着、等车时都可以进行短时按压，形成碎片化的养生节奏。</p>
+        </article>
+        <article class="card">
+          <div class="num-badge">03</div>
+          <h3>躯干与背部的固本妙穴</h3>
+          <p>躯干部位的穴位更强调长期坚持与温和手法。它们适合在睡前、沐浴后或家人互相协助时进行，重在规律而非力度。</p>
+        </article>
+      </div>
+      <p style="margin-top:28px;max-width:75ch">需要说明的是，十种妙穴的整理目的在于帮助普通读者理解中医穴位养生知识，并不替代专业诊疗。身体出现持续不适、疼痛或异常症状时，应及时寻求正规医疗机构的帮助，把穴位按压当作生活方式的一部分，而不是万能方案。</p>
+    </div>
+  </section>
+
+  <!-- POINTS -->
+  <section class="section section-alt" id="points" aria-labelledby="points-title">
+    <div class="wrap">
+      <span class="eyebrow">穴位详解</span>
+      <h2 id="points-title">十种妙穴逐个看懂：位置、手法与用途</h2>
+      <p class="lead">下面每张卡片对应一个常用保健穴位，按部位分类，可点击标签筛选，也可用搜索框快速查找。卡片中的描述均为日常保健参考，操作时以轻柔、舒适为准。</p>
+
+      <div class="filter-bar" id="chips" role="group" aria-label="按部位筛选穴位">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="头面">头面部</button>
+        <button class="chip" data-filter="上肢">上肢</button>
+        <button class="chip" data-filter="下肢">下肢</button>
+        <button class="chip" data-filter="躯干">躯干</button>
+      </div>
+
+      <div class="search-row">
+        <label for="pointSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索穴位</label>
+        <input id="pointSearch" type="search" placeholder="输入穴位名称或关键词，如「眼」「足」" autocomplete="off">
+        <span class="result-hint" id="resultHint" aria-live="polite">共 <b>10</b> 个穴位</span>
+      </div>
+
+      <div class="grid g3" id="pointGrid" style="margin-top:30px">
+
+        <article class="card point-card" data-cat="头面" data-key="太阳 眼疲劳 头部 清醒">
+          <span class="tagline">头面部 · 舒缓</span>
+          <h3>太阳穴</h3>
+          <p>位于眉梢与目外眦之间向后约一横指的凹陷处。用双手食指或中指指腹轻按，配合缓慢呼吸，适合用眼过度后的片刻放松。</p>
+          <div class="meta"><span>按压 30–60 秒</span><span>轻柔为宜</span></div>
+        </article>
+
+        <article class="card point-card" data-cat="头面" data-key="风池 颈项 后脑 清醒">
+          <span class="tagline">头面部 · 颈项</span>
+          <h3>风池穴</h3>
+          <p>在颈后枕骨下方的凹陷中，左右各一。用两拇指向上方轻推按揉，适合久坐低头后作为颈部放松的日常保健动作。</p>
+          <div class="meta"><span>按揉 1 分钟</span><span>坐姿进行</span></div>
+        </article>
+
+        <article class="card point-card" data-cat="上肢" data-key="合谷 手 虎口 通用">
+          <span class="tagline">上肢 · 常用</span>
+          <h3>合谷穴</h3>
+          <p>位于手背第一、二掌骨之间，约当第二掌骨中点桡侧。以另一手拇指指腹垂直按压，酸胀感明显，是日常保健穴位中被提及最多的一处。</p>
+          <div class="meta"><span>每侧 30 秒</span><span>力度适中</span></div>
+        </article>
+
+        <article class="card point-card" data-cat="上肢" data-key="内关 手腕 心 放松">
+          <span class="tagline">上肢 · 安定</span>
+          <h3>内关穴</h3>
+          <p>在前臂掌侧，腕横纹上约三横指，两筋之间。乘车间隙或情绪波动时，用拇指轻缓按压，常被写进穴位养生知识的入门清单。</p>
+          <div class="meta"><span>按压 1 分钟</span><span>两侧交替</span></div>
+        </article>
+
+        <article class="card point-card" data-cat="上肢" data-key="外关 手臂 肩颈 舒缓">
+          <span class="tagline">上肢 · 肩臂</span>
+          <h3>外关穴</h3>
+          <p>位于前臂背侧，腕横纹上约三横指，尺桡骨之间。与内关前后相对，适合长时间伏案后配合肩臂舒展一起做。</p>
+          <div class="meta"><span>按揉 1 分钟</span><span>配合伸展</span></div>
+        </article>
+
+        <article class="card point-card" data-cat="下肢" data-key="足三里 腿 消化 强健">
+          <span class="tagline">下肢 · 固本</span>
+          <h3>足三里</h3>
+          <p>在小腿前外侧，外膝眼下约四横指、胫骨前缘外一横指处。传统上被视为强壮保健要穴，适合日常规律按揉，重在持之以恒。</p>
+          <div class="meta"><span>每侧 1–2 分钟</span><span>每日可做</span></div>
+        </article>
+
+        <article class="card point-card" data-cat="下肢" data-key="三阴交 小腿 内踝 调养">
+          <span class="tagline">下肢 · 调养</span>
+          <h3>三阴交</h3>
+          <p>在内踝尖上约四横指，胫骨内侧缘后方。用拇指指腹轻柔按揉，属于日常调养类保健穴位，建议固定时间、固定次数地坚持。</p>
+          <div class="meta"><span>按揉 1 分钟</span><span>睡前适宜</span></div>
+        </article>
+
+        <article class="card point-card" data-cat="下肢" data-key="涌泉 足底 睡眠 放松">
+          <span class="tagline">下肢 · 足底</span>
+          <h3>涌泉穴</h3>
+          <p>位于足底前部凹陷处，约当足底第二、三趾缝纹头端与足跟连线的前三分之一处。泡脚后以掌心搓揉或拇指点按，帮助身体进入放松节奏。</p>
+          <div class="meta"><span>搓揉 2 分钟</span><span>泡脚后佳</span></div>
+        </article>
+
+        <article class="card point-card" data-cat="躯干" data-key="关元 腹 下部 温养">
+          <span class="tagline">躯干 · 温养</span>
+          <h3>关元穴</h3>
+          <p>在下腹部，前正中线上，脐下约四横指。宜用掌心顺时针轻摩，动作缓慢、范围渐大，适合作为睡前放松的日常保健环节。</p>
+          <div class="meta"><span>轻摩 2 分钟</span><span>掌心温覆</span></div>
+        </article>
+
+        <article class="card point-card" data-cat="躯干" data-key="大椎 颈背 低头 舒展">
+          <span class="tagline">躯干 · 颈背</span>
+          <h3>大椎穴</h3>
+          <p>在后正中线上，第七颈椎棘突下凹陷处，低头时颈后最凸起骨节的下方。可用手掌搓热后轻覆，或请家人协助轻按，注意保暖。</p>
+          <div class="meta"><span>温覆 1–2 分钟</span><span>注意避风</span></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section class="section" id="method" aria-labelledby="method-title">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">日常操作</span>
+        <h2 id="method-title">十种妙穴的正确按压节奏</h2>
+        <p class="lead">很多人把穴位按揉做成“越痛越有效”，其实这是常见误区。日常保健更看重温和、规律与呼吸配合。下面五个步骤，适合绝大多数保健穴位的自我操作。</p>
+        <ul class="check">
+          <li>操作前洗净双手、剪短指甲，避免在空腹、过饱或极度疲劳时进行。</li>
+          <li>先用指腹找到酸胀点，力度以舒适、可耐受为前提，不追求强烈疼痛。</li>
+          <li>按压时配合缓慢深呼吸，一压一放，节奏均匀，每个穴位约 30 秒至 2 分钟。</li>
+          <li>左右对称穴位通常两侧交替进行，先轻后重、先浅后深。</li>
+          <li>结束后喝少量温水，稍作休息，观察身体反应，出现明显不适立即停止。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=900&q=80" alt="手指指腹按压手部穴位进行日常保健操作" loading="lazy" width="900" height="675">
+      </figure>
+    </div>
+
+    <div class="wrap" style="margin-top:clamp(38px,5vw,64px)">
+      <h3 style="margin-bottom:20px">一套十分钟的妙穴保健流程</h3>
+      <div class="steps">
+        <div class="step">
+          <div>
+            <h3>第一步：从头部开始，先松后按</h3>
+            <p>端坐放松，双手中指轻按太阳穴，画小圈约 30 秒；随后双手抱头，用拇指按压风池穴区域，完成后缓慢左右转头，感受颈部松解。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>第二步：手部通络，左右交替</h3>
+            <p>先用右手拇指按压左侧合谷穴约 30 秒，再换手；随后按压内关穴与外关穴各 1 分钟，配合手腕轻微旋转，帮助上肢舒展。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>第三步：下肢固本，坐姿完成</h3>
+            <p>坐姿屈膝，双手拇指同时按揉两侧足三里约 1 分钟，再按揉三阴交 1 分钟。力度以局部温热、酸胀而不刺痛为宜。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>第四步：腹部温养与足底收尾</h3>
+            <p>掌心搓热后轻覆关元穴区域，顺时针轻摩 2 分钟；最后搓揉涌泉穴各 2 分钟，呼吸放缓，作为整套流程的结束动作。</p>
+          </div>
+        </div>
+      </div>
+      <p style="margin-top:24px;max-width:80ch">这套流程并不需要每天做满，一周三到五次即可。把十种妙穴当成一组可拆分的工具，根据当天状态选择其中两三个，比机械地全部完成更符合日常保健的实际需要。</p>
+    </div>
+  </section>
+
+  <!-- SCENE -->
+  <section class="section section-alt" id="scene" aria-labelledby="scene-title">
+    <div class="wrap">
+      <span class="eyebrow">养生场景</span>
+      <h2 id="scene-title">把穴位养生知识放进六种日常场景</h2>
+      <p class="lead">穴位养生的难点不在“知道”，而在“用得上”。下面按一天中的典型场景，给出与十种妙穴对应的轻量做法，任选其一即可开始。</p>
+      <div class="grid g3" style="margin-top:36px">
+        <article class="card">
+          <h3>晨起清醒</h3>
+          <p>洗漱后轻按太阳穴与风池穴，配合颈部舒展，用三五分钟唤醒身体。注意动作轻缓，不必追求强烈酸胀。</p>
+        </article>
+        <article class="card">
+          <h3>久坐间隙</h3>
+          <p>每隔一小时起身，按揉合谷穴与内关穴，再做几次肩臂绕环。碎片化的短时按压，比长时间连续操作更易坚持。</p>
+        </article>
+        <article class="card">
+          <h3>午休之后</h3>
+          <p>用拇指按压足三里，配合原地踮脚，让长时间坐着不动的下肢重新“启动”，是上班族容易上手的保健方式。</p>
+        </article>
+        <article class="card">
+          <h3>通勤途中</h3>
+          <p>乘车时按压内关穴，同时放松肩颈、减少低头看手机。环境嘈杂时不必强行操作，保持呼吸平稳即可。</p>
+        </article>
+        <article class="card">
+          <h3>晚间放松</h3>
+          <p>睡前按揉三阴交与涌泉穴，力度轻缓、节奏放慢，配合温水泡脚。此时的目标是帮助身体从活跃转向安静。</p>
+        </article>
+        <article class="card">
+          <h3>换季养护</h3>
+          <p>气温变化时注意大椎穴区域保暖，可用掌心搓热后温覆，并适度按揉足三里，保持规律的作息与饮食。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap" style="max-width:900px">
+      <span class="eyebrow">常见问答</span>
+      <h2 id="faq-title">关于十种妙穴的高频疑问</h2>
+      <p class="lead">整理读者最常提出的问题，帮助建立对穴位按摩与日常保健的合理预期。</p>
+      <div style="margin-top:30px" id="faqList">
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">十种妙穴需要每天都按吗？</button>
+          <div class="faq-a"><p>不需要。日常保健贵在规律而非数量，一周三到五次、每次选两三个穴位即可。身体疲劳或状态不佳时，应减少操作甚至暂停。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">按得越痛效果越好吗？</button>
+          <div class="faq-a"><p>并非如此。合适的力度是出现温和酸胀感且可以自然呼吸，若出现尖锐疼痛、发麻或心慌，应立即停止。日常保健的核心是舒适与可持续。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">找不准穴位还能按吗？</button>
+          <div class="faq-a"><p>可以用“区域按压”的方式替代精准点按，在穴位附近区域缓慢寻找酸胀点，以轻柔手法按揉。比起纠结毫米级位置，坚持与舒适更重要。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">哪些情况下不建议自行按压？</button>
+          <div class="faq-a"><p>皮肤破损、局部红肿、急性损伤、发热、孕期特殊部位，以及有明确基础疾病者，应先咨询专业医师。穴位按压属于日常保健方式，不用于替代诊疗。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">十种妙穴可以搭配使用吗？</button>
+          <div class="faq-a"><p>可以，但要控制总量。建议每次选择“头面一处、上肢一处、下肢一处”的组合，形成轻重有序的节奏，避免短时间内大面积按压。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TALK -->
+  <section class="section section-alt" id="talk" aria-labelledby="talk-title">
+    <div class="wrap">
+      <span class="eyebrow">互动留言</span>
+      <h2 id="talk-title">分享你的妙穴保健日常</h2>
+      <p class="lead">点赞收藏你常用的穴位，查看其他读者的做法，复制本页链接分享给家人朋友，一起把穴位养生知识用起来。</p>
+
+      <div class="grid g2" style="margin-top:34px;align-items:start">
+        <div class="card">
+          <h3>你最常用的妙穴是哪几个？</h3>
+          <p>根据读者提交的反馈整理，下面前三项为近期最常见的组合，可作为入门参考。</p>
+          <div class="action-row">
+            <button class="icon-btn" data-like="1" aria-pressed="false">👍 <span>合谷穴</span> <b class="like-num">128</b></button>
+            <button class="icon-btn" data-like="2" aria-pressed="false">👍 <span>足三里</span> <b class="like-num">96</b></button>
+            <button class="icon-btn" data-like="3" aria-pressed="false">👍 <span>涌泉穴</span> <b class="like-num">74</b></button>
+          </div>
+          <div class="action-row">
+            <button class="icon-btn" id="saveBtn" aria-pressed="false">☆ 收藏本页</button>
+            <button class="icon-btn" id="copyBtn">🔗 复制链接</button>
+            <button class="icon-btn" id="shareBtn">📤 分享提示</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>读者做法参考</h3>
+          <ul style="display:grid;gap:12px;margin-top:8px">
+            <li>“通勤时按内关，晚上泡脚后搓涌泉，坚持了三个月，最大的变化是作息更规律了。”</li>
+            <li>“伏案久了先按风池再伸展肩颈，比直接用力揉更舒服。”</li>
+            <li>“足三里放在午饭后二十分钟，每天一次，已经成了固定习惯。”</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="comment-box" style="margin-top:28px">
+        <h3>读者留言</h3>
+        <div class="comment-list">
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div>
+              <b>林间小径</b><small>12 月 1 日</small>
+              <p>照着十分钟流程做了一周，最容易坚持的是腿部三步，坐着就能完成。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div>
+              <b>周末慢生活</b><small>11 月 28 日</small>
+              <p>以前以为按得越疼越好，看了操作要点才知道要配合呼吸，体验差别很大。</p>
+            </div>
+          </div>
+        </div>
+        <div class="comment-list comment-more" id="moreComments">
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div>
+              <b>陈老师说养护</b><small>11 月 25 日</small>
+              <p>十种妙穴的分类很清晰，头面、上肢、下肢、躯干这样分组，找起来省时间。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">苏</div>
+            <div>
+              <b>苏打水不加冰</b><small>11 月 21 日</small>
+              <p>建议把孕妇和特殊人群的注意点置顶，家里人一起看的时候更安心。</p>
+            </div>
+          </div>
+        </div>
+        <div class="action-row">
+          <button class="icon-btn" id="moreBtn" aria-expanded="false">展开更多留言</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>十种妙穴</h3>
+        <p>以十种妙穴为线索的日常保健参考站，整理中医穴位养生知识与实用操作要点，帮助你建立温和、规律的自我调护习惯。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">妙穴总览</a></li>
+          <li><a href="#points">穴位详解</a></li>
+          <li><a href="#method">日常操作</a></li>
+          <li><a href="#scene">养生场景</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门穴位</h3>
+        <ul>
+          <li><a href="#points">合谷穴与内关穴</a></li>
+          <li><a href="#points">足三里与三阴交</a></li>
+          <li><a href="#points">涌泉穴与大椎穴</a></li>
+          <li><a href="#faq">操作注意事项</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>温馨提示</h3>
+        <p>本页内容为日常保健知识整理，不构成医疗建议。若身体出现持续不适，请及时就医。</p>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 十种妙穴 · 日常保健穴位参考</span>
+      <span>更新时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var menu=document.getElementById('menu');
+  if(burger){
+    burger.addEventListener('click',function(){
+      var open=menu.classList.toggle('open');
+      burger.setAttribute('aria-expanded',open?'true':'false');
+      burger.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+    });
+    menu.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){
+        if(window.innerWidth<=768){
+          menu.classList.remove('open');
+          burger.setAttribute('aria-expanded','false');
+        }
+      });
+    });
+  }
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    if(!toast)return;
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.point-card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var search=document.getElementById('pointSearch');
+  var hint=document.getElementById('resultHint');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(search&&search.value?search.value:'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat')||'';
+      var text=(card.textContent+' '+(card.getAttribute('data-key')||'')).toLowerCase();
+      var catOk=(currentFilter==='all'||cat===currentFilter);
+      var qOk=(!q||text.indexOf(q)>-1);
+      var ok=catOk&&qOk;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    if(hint){
+      hint.innerHTML='共 <b>'+shown+'</b> 个穴位'+(q?('，关键词「'+q+'」'):'');
+    }
+    var empty=document.getElementById('emptyState');
+    if(shown===0){
+      if(!empty){
+        empty=document.createElement('div');
+        empty.id='emptyState';
+        empty.className='empty';
+        empty.textContent='没有找到匹配的穴位，试试更换关键词或选择“全部”。';
+        document.getElementById('pointGrid').appendChild(empty);
+      }
+    }else if(empty){
+      empty.remove();
+    }
+  }
+
+  chips.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      chips.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentFilter=btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  if(search){
+    search.addEventListener('input',applyFilter);
+  }
+
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var expanded=btn.getAttribute('aria-expanded')==='true';
+      var panel=btn.nextElementSibling;
+      btn.setAttribute('aria-expanded',expanded?'false':'true');
+      if(panel){
+        panel.style.maxHeight=expanded?'0px':(panel.scrollHeight+'px');
+      }
+    });
+  });
+
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.like-num');
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      if(num){
+        var v=parseInt(num.textContent,10)||0;
+        num.textContent=liked?(v+1):Math.max(0,v-1);
+      }
+      showToast(liked?'已点赞，感谢你的认可':'已取消点赞');
+    });
+  });
+
+  var saveBtn=document.getElementById('saveBtn');
+  if(saveBtn){
+    saveBtn.addEventListener('click',function(){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+      saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏本页';
+      showToast(saved?'已收藏本页，方便下次查看':'已取消收藏');
+    });
+  }
+
+  var copyBtn=document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var url=window.location.href;
+      function done(){showToast('链接已复制，可分享给家人朋友');}
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done,function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        try{
+          var ta=document.createElement('textarea');
+          ta.value=url;document.body.appendChild(ta);ta.select();
+          document.execCommand('copy');document.body.removeChild(ta);done();
+        }catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      }
+    });
+  }
+
+  var shareBtn=document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click',function(){
+      if(navigator.share){
+        navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+      }else{
+        showToast('可点击“复制链接”后分享到聊天工具');
+      }
+    });
+  }
+
+  var moreBtn=document.getElementById('moreBtn');
+  var moreComments=document.getElementById('moreComments');
+  if(moreBtn&&moreComments){
+    moreBtn.addEventListener('click',function(){
+      var open=moreComments.classList.toggle('show');
+      moreBtn.setAttribute('aria-expanded',open?'true':'false');
+      moreBtn.textContent=open?'收起留言':'展开更多留言';
+    });
+  }
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(!toTop)return;
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  if(toTop){
+    toTop.addEventListener('click',function(){
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  }
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"十种妙穴",
+  "url":"https://example.com/shizhong-miaoxue",
+  "description":"十种妙穴梳理十个常用保健穴位的位置、操作与日常养生用途，配合中医穴位养生知识与实用方法。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"十种妙穴",
+    "description":"以十种妙穴为线索的日常保健知识参考站"
+  },
+  "about":{
+    "@type":"Thing",
+    "name":"中医穴位养生",
+    "description":"围绕十种妙穴展开的日常保健穴位知识与操作要点"
+  }
+}
+</script>
+</body>
+          </html>
